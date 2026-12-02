@@ -1,4 +1,4 @@
-<div align="center"><a href="https://github.com/lichongjia"><img src="https://gitee.com/lichongjia/image-hosting/raw/master/github_readme/LOGO.svg"></a></div></br></br></br>
+<div align="center"><a href="https://github.com/lichongjia"><img src="./assets/LOGO.svg"></a></div></br></br></br>
 
 <p align="center"><img src="https://profile-counter.glitch.me/lichongjia/count.svg"></p>
 <p align="center">
