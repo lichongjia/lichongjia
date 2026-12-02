@@ -1,6 +1,5 @@
 <div align="center"><a href="https://github.com/lichongjia"><img src="./assets/LOGO.svg"></a></div></br></br></br>
 
-<p align="center"><img src="https://profile-counter.glitch.me/lichongjia/count.svg"></p>
 <p align="center">
   <a href="https://github.com/lichongjia"><img alt="GitHub" title="GitHub" height="32" width="32" src="./assets/github.svg"></a>
   <a href="https://twitter.com/lichongjia"><img alt="Twitter" title="Twitter" height="32" width="32" src="./assets/twitter.svg"></a>
